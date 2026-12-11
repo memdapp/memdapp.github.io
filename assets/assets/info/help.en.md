@@ -1,6 +1,6 @@
 # MEMDAPP — USER MANUAL
 
-**Document version:** 1.1 (for Memdapp 0.2.7)
+**Document version:** 1.1 (for Memdapp 0.2.8)
 
 ---
 
@@ -14,7 +14,7 @@
 - **Spaces** — thematic sections for grouping notes and streams.
 - Tags and labels for additional organization.
 - Synchronization with Yandex Disk and Google Drive cloud storage (optional).
-- Export to TXT, Markdown, HTML, EPUB, DOCX.
+- Export to TXT, Markdown, HTML, EPUB, FB2, DOCX.
 - Import from JSON and Google Keep.
 - Dark and light themes, customizable font and width.
 
@@ -120,7 +120,7 @@ In document settings, select **"Move to trash"**. You can restore it from the tr
 
 ## 5. STREAM
 
-A **stream** is a collection of notes. Its main purpose is to combine several notes for export into a single file (EPUB, DOCX, Markdown, HTML, TXT). For example, book chapters or collection articles.
+A **stream** is a collection of notes. Its main purpose is to combine several notes for export into a single file (EPUB, FB2, DOCX, Markdown, HTML, TXT). For example, book chapters or collection articles.
 
 ### 5.1. CREATING A STREAM
 In the sidebar, select **"Streams" -> "Add stream"**. Or tap **"+"** on the streams screen.
@@ -132,7 +132,7 @@ Open a note -> **"List" -> "Toggle streams"** -> check the desired streams.
 On the stream screen, tap **"Sort"**. Drag and drop notes into the desired order. The order is saved for export.
 
 ### 5.4. EXPORTING A STREAM
-On the stream screen, tap **"Download"** and choose a format (see Section 12). In EPUB and DOCX, you can enable **"Show headings"** — note titles will then become chapter headings.
+On the stream screen, tap **"Download"** and choose a format (see Section 12). In EPUB, FB2 and DOCX, you can enable **"Show headings"** — note titles will then become chapter headings.
 
 ---
 
@@ -260,7 +260,7 @@ If something goes wrong, in the sidebar (long press on **"Synchronization"**) th
 In the sidebar, tap the current authorization -> **"Clear authorization"**. Data on the cloud drive will remain, but the app will stop working with it until you authorize again and enter the key.
 
 ### 10.6. GOOGLE DRIVE NOTES
-Synchronization with Google Drive is available in the regular version of the app. A separate "Google Authorization [!DEV]" item is no longer required.
+Synchronization with Google Drive is available in the regular version of the app.
 
 Connection steps:
 - **"Authorization" -> "Google Authorization"**;
@@ -334,10 +334,11 @@ Open a note or stream -> **"Download"**. Available formats:
 - **Markdown (`.md`)** — text with markup;
 - **HTML (`.html`)** — text with HTML markup;
 - **EPUB (`.epub`)** — e-book;
+- **FB2 (`.fb2`)** — e-book;
 - **DOCX (`.docx`)** — Word document.
 
 Options:
-- **"Show headings"** — note titles become chapter headings (for EPUB, DOCX, Markdown);
+- **"Show headings"** — note titles become chapter headings (for EPUB, FB2, DOCX, Markdown);
 - **"Archive"** — pack into ZIP;
 - **"Internal storage"** — save to the app's internal folder (can be downloaded later from "Downloads").
 
@@ -416,8 +417,8 @@ Separately: if you forgot the password for the `.memd.key` file or QR code, but 
 ### 14.3. "Where did my data go"
 Check the trash (trash button in the top bar). Deleted notes are stored there until you delete them permanently.
 
-### 14.4. "Cannot open EPUB / DOCX"
-Make sure your device has an app for reading EPUB or Word files. Files are saved to the downloads folder or the app's internal storage ("Downloads" section).
+### 14.4. "Cannot open EPUB / FB2 / DOCX"
+Make sure your device has an app for reading EPUB, FB2 or Word files. Files are saved to the downloads folder or the app's internal storage ("Downloads" section).
 
 ### 14.5. "Slow download from GitHub"
 Release files on GitHub may download slowly in some regions. Use the mirror on our server:
