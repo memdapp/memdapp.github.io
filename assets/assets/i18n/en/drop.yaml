@@ -1,3 +1,5 @@
+settings: "Drop settings"
+editorSettings: "Editor settings"
 toggle:
   flows: "Toggle flows"
   readIn: "Toggle additional"

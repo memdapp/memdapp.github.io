@@ -52,6 +52,7 @@ importFileDialog:
   label: "Импорт файла"
 importData: "Импорт данных"
 exportData: "Экспорт данных"
+exportAs: "Экспортировать как ..."
 sortByTitle: "По заголовку"
 sortByDate: "По дате"
 sortByCount: "По количеству"

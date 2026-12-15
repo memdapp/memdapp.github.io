@@ -52,6 +52,7 @@ importFileDialog:
   label: "Import file"
 importData: "Import data"
 exportData: "Export data"
+exportAs: "Export as..."
 sortByTitle: "By title"
 sortByDate: "By date"
 sortByCount: "By count"
