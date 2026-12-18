@@ -1,4 +1,9 @@
+dataExport: "Data export"
+dataImport: "Data import"
+import:
+  title: "Import"
 export:
+  title: "Export"
   selectArea: "Select area"
   changeArea: "Change area"
   exportData: "Export data"

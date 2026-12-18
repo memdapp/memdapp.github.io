@@ -1,6 +1,6 @@
 # MEMDAPP — USER MANUAL
 
-**Document version:** 1.1 (for Memdapp 0.2.8)
+**Document version:** 1.1 (for Memdapp 0.2.9)
 
 ---
 

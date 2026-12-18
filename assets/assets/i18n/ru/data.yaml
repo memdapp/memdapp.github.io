@@ -1,4 +1,9 @@
+dataExport: "Экспорт данных"
+dataImport: "Импорт данных"
+import:
+  title: "Импорт"
 export:
+  title: "Экспорт"
   selectArea: "Выбрать пространство"
   changeArea: "Сменить пространство"
   exportData: "Экспорт данных"

@@ -20,15 +20,14 @@ drawer:
   fromTrash: "Из корзины"
   flowList: "Потоки"
   dataDownloads: "Загрузки"
-  dataExport: "Экспорт данных"
-  dataImport: "Импорт данных"
+  dataBackup: "Копии данных"
   sync: "Синхро: {count}"
   syncClearCache: "Очистить синхро кэш"
   syncFillStack: "Заполнить синхро стек"
   syncReset: "Перезапустить синхро"
-  version: "Версия {version} \nСборка {buildDate}"
+  version: "{version} ⏱ {buildDate}"
   info: "Информация"
-  dropHelper: "Дополнительный список"
+  dropHelper: "Дополнительные"
 search:
   query: "Поисковый запрос"
 ux:
