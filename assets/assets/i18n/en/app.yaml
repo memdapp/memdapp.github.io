@@ -1,6 +1,7 @@
 title: "Memd app"
 error: 'Error'
 copy: 'Copy'
+copiedAs: "Copied: {data}"
 delete: 'Delete'
 addBelow: 'Add item below'
 elementNotFound: 'Element not found'
@@ -12,8 +13,19 @@ area:
 tags:
   add: "Add"
   new: "New tag"
+  clear: "Clear +{included} -{excluded}"
   no: "There are no tags yet."
   edit: "Edit tags"
+period:
+  today: "Today"
+  yesterday: "Yesterday"
+  dayBeforeYesterday: "Day before yesterday"
+  thisWeek: "This week"
+  lastWeek: "Last week"
+  weekBeforeLast: "Week before last"
+  thisMonth: "This month"
+  lastMonth: "Last month"
+  monthBeforeLast: "Month before last"
 drawer:
   auth: "Authorisation"
   toTrash: "To trash"

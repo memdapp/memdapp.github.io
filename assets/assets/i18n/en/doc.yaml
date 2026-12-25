@@ -1,3 +1,4 @@
+copied: "Copied"
 title:
   placeholder: "Title"
 property:
@@ -12,9 +13,9 @@ settings:
   label: "Settings"
   readonly: "Read only"
   blur: "Blur view"
-  editTags: "Edit tags"
+  editTags: "Edit tags: {count}"
   editLabel: "Edit label"
-  changeArea: "Change area"
+  changeArea: "Change area: '{area}'"
   moveToTrash: "Move to trash"
   occurredOn: "Occurred on {date}"
 trash:

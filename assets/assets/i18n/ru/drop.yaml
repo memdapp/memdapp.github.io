@@ -1,3 +1,6 @@
+type:
+  text: "Текст"
+  list: "Список"
 settings: "Настройки  заметки"
 editorSettings: "Настройки редактора"
 toggle:
@@ -17,6 +20,7 @@ deleteFromReadInAcceptDialog:
   title: "Удалить из дополнительного списка"
   body: "Заметка будет удалена из дополнительного списка"
   buttonLabel: "Удалить"
-type:
-  text: "Текст"
-  list: "Список"
+changeTypeDialog:
+  title: "Сменить тип документа"
+  body: "Тип меняется со стиранием докумнта"
+  buttonLabel: "Сменить тип"

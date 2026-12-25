@@ -1,3 +1,6 @@
+type:
+  text: "Text"
+  list: "List"
 settings: "Drop settings"
 editorSettings: "Editor settings"
 toggle:
@@ -17,6 +20,7 @@ deleteFromReadInAcceptDialog:
   title: "Remove from additional list"
   body: "The drop will be deleted from additional list."
   buttonLabel: "Delete"
-type:
-  text: "Text"
-  list: "List"
+changeTypeDialog:
+  title: "Change document type"
+  body: "Changing the type will clear the document"
+  buttonLabel: "Change type"

@@ -1,6 +1,7 @@
 title: "Приложение memd"
 error: 'Ошибка'
 copy: 'Скопировать'
+copiedAs: "Скопированно: {data}"
 delete: 'Удалить'
 addBelow: 'Добавить элемент ниже'
 elementNotFound: 'Элемент не найден'
@@ -12,8 +13,19 @@ area:
 tags:
   add: "Добавить"
   new: "Новый тег"
+  clear: "Очистить +{included} -{excluded}"
   no: "Пока нет тегов"
   edit: "Редактировать теги"
+period:
+  today: "Сегодня"
+  yesterday: "Вчера"
+  dayBeforeYesterday: "Позавчера"
+  thisWeek: "Эта неделя"
+  lastWeek: "Прошлая неделя"
+  weekBeforeLast: "Позапрошлая неделя"
+  thisMonth: "Этот месяц"
+  lastMonth: "Прошлый месяц"
+  monthBeforeLast: "Позапрошлый месяц"
 drawer:
   auth: "Авторизация"
   toTrash: "В корзину"

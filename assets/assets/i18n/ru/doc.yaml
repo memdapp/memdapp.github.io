@@ -1,3 +1,4 @@
+copied: "Скопированно"
 title:
   placeholder: "Заголовок"
 property:
@@ -12,9 +13,9 @@ settings:
   label: "Настройки"
   readonly: "Только чтение"
   blur: "Размыть просмотр"
-  editTags: "Редактировать теги"
+  editTags: "Редактировать теги: {count}"
   editLabel: "Редактировать метку"
-  changeArea: "Сменить пространство"
+  changeArea: "Сменить пространство: '{area}'"
   moveToTrash: "Удалить в корзину"
   occurredOn: "Произошло {date}"
 trash:
