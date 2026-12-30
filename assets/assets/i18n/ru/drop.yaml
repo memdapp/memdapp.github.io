@@ -1,6 +1,7 @@
 type:
   text: "Текст"
   list: "Список"
+  score: "Ноты"
 settings: "Настройки  заметки"
 editorSettings: "Настройки редактора"
 toggle:

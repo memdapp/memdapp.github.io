@@ -1,6 +1,7 @@
 type:
   text: "Text"
   list: "List"
+  score: "Music"
 settings: "Drop settings"
 editorSettings: "Editor settings"
 toggle:
